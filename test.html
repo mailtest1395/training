@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>[Dooray!] 로그인 보안 알림 - 비밀번호 재설정 필요</title>
+</head>
+<body style="margin:0; padding:0; background-color:#eef1f3; font-family:'Malgun Gothic','Apple SD Gothic Neo', Arial, sans-serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0" style="background-color:#eef1f3; padding:30px 0;">
+<tr>
+<td align="center">
+
+<table width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff; border-radius:8px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.08);">
+
+  <!-- 헤더: 실제 Dooray 컬러(#365CE1) 반영, 로고는 흰 배경 위 블루 워드마크 -->
+  <tr>
+    <td style="background-color:#ffffff; padding:20px 30px; border-bottom:1px solid #f0f0f0;">
+      <table width="100%">
+        <tr>
+          <td style="color:#365CE1; font-size:24px; font-weight:800; letter-spacing:-0.5px; font-family:Arial, sans-serif;">
+            Dooray<span style="color:#365CE1;">!</span>
+          </td>
+          <td align="right" style="color:#999; font-size:12px;">
+            계정 보안센터
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 경고 배너 -->
+  <tr>
+    <td style="background-color:#fff4e5; border-left:4px solid #ff9a3d; padding:14px 30px;">
+      <span style="color:#b9610a; font-weight:bold; font-size:14px;">
+        ⚠ 비정상 로그인 시도가 감지되었습니다
+      </span>
+    </td>
+  </tr>
+
+  <!-- 본문 -->
+  <tr>
+    <td style="padding:28px 30px 10px 30px; color:#333333; font-size:14px; line-height:1.75;">
+      <p style="margin-top:0;">안녕하세요, <b>{{수신자 이름}}</b>님.</p>
+
+      <p>
+        회원님의 Dooray! 계정으로
+        <b>등록되지 않은 기기</b>에서 로그인 시도가 있었습니다.
+      </p>
+
+      <!-- 로그인 정보 카드 -->
+      <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f5f6fb; border-radius:6px; margin:16px 0;">
+        <tr>
+          <td style="padding:16px 20px; font-size:13px; color:#555;">
+            <table width="100%" cellpadding="4" cellspacing="0">
+              <tr><td style="color:#888; width:100px;">시도 일시</td><td>{{오늘 날짜}} 14:32:07 (KST)</td></tr>
+              <tr><td style="color:#888;">접속 위치</td><td>중국 광둥성 선전시 (추정)</td></tr>
+              <tr><td style="color:#888;">IP 주소</td><td>118.123.xx.xx <span style="color:#b9610a;">(국외 IP)</span></td></tr>
+              <tr><td style="color:#888;">운영체제</td><td>Windows 11 (64비트)</td></tr>
+              <tr><td style="color:#888;">브라우저</td><td>Chrome 158.0.8127.109</td></tr>
+              <tr><td style="color:#888;">기기 유형</td><td>Desktop (등록되지 않은 기기)</td></tr>
+              <tr><td style="color:#888;">로그인 결과</td><td style="color:#d93025; font-weight:bold;">인증 실패 (비밀번호 3회 오류 후 임시 통과)</td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <p>
+        본인이 시도한 로그인이 아니라면 계정이 탈취되었을 가능성이 있습니다.
+        아래 버튼을 눌러 <b style="color:#b9610a;">본인 확인 및 비밀번호 재설정</b>을
+        지금 바로 진행해 주세요. 24시간 이내 조치가 없을 경우 계정이 임시 잠금 처리됩니다.
+      </p>
+
+      <!-- CTA 버튼: 실제 '무료체험' 버튼 톤과 동일한 블루 -->
+      <table width="100%" cellpadding="0" cellspacing="0">
+        <tr>
+          <td align="center" style="padding:20px 0 10px 0;">
+            <a href="#TRAINING-PLATFORM-TRACKING-LINK#"
+               style="background-color:#365CE1; color:#ffffff; text-decoration:none;
+                      padding:14px 36px; border-radius:6px; font-weight:bold; font-size:15px;
+                      display:inline-block;">
+              계정 보안 확인하기
+            </a>
+          </td>
+        </tr>
+      </table>
+
+      <p style="font-size:12px; color:#999; text-align:center; margin-top:0;">
+        본인이 로그인한 경우 이 메일을 무시하셔도 됩니다.
+      </p>
+
+      <p style="font-size:12px; color:#777;">
+        버튼이 작동하지 않을 경우 아래 링크를 복사하여 브라우저 주소창에 붙여넣어 주세요.<br>
+        <span style="color:#365CE1;">https://dooray-account-security.com/verify?token=xxxx</span>
+      </p>
+
+      <hr style="border:none; border-top:1px solid #eee; margin:22px 0;">
+
+      <p style="font-size:12px; color:#999;">
+        본 메일은 Dooray! 계정 보안 시스템에서 자동 발송되었습니다.<br>
+        문의: Dooray! 고객센터 (helpdesk@{{도메인}}.dooray.com)
+      </p>
+    </td>
+  </tr>
+
+  <!-- 푸터 -->
+  <tr>
+    <td style="background-color:#f7f9fa; padding:16px 30px; font-size:11px; color:#aaa; text-align:center;">
+      © NHN Dooray! 본 메일은 발신전용이며 회신되지 않습니다.
+    </td>
+  </tr>
+
+</table>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
