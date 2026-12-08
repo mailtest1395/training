@@ -75,7 +75,7 @@
         <tr>
           <td align="center" style="padding:20px 0 10px 0;">
             <!-- ★ 클릭 기록 수집: 훈련 플랫폼이 아래 추적 링크를 자동 치환합니다. 안내페이지 주소는 플랫폼의 "클릭 후 이동 페이지(랜딩 페이지)" 설정에 입력하세요. -->
-            <a href="https://mailtest1395.github.io/security_guide/guide.html" target="_blank" rel="noopener"
+            <a href="https://mailtest1395.github.io/security_guide/guide.html?name={{이름}}&email={{이메일}}&event=button" target="_blank" rel="noopener"
                style="background-color:#365CE1; color:#ffffff; text-decoration:none;
                       padding:14px 36px; border-radius:6px; font-weight:bold; font-size:15px;
                       display:inline-block;">
@@ -85,14 +85,14 @@
         </tr>
       </table>
 
-      <p style="font-size:12px; color:#999; text-align:center; margin-top:0; margin-bottom:20px;">
+      <p style="font-size:12px; color:#999; text-align:center; margin-top:0;">
         본인이 로그인한 경우 이 메일을 무시하셔도 됩니다.
       </p>
 
-      <p style="font-size:12px; color:#777; margin-top:0;">
+      <p style="font-size:12px; color:#777;">
         계정 보안 확인하기 버튼이 작동하지 않을 경우 아래 링크를 클릭해주세요.<br>
         <!-- ★ 이 링크도 같은 추적 링크를 사용해야 클릭이 기록됩니다 -->
-        <a href="https://mailtest1395.github.io/security_guide/guide.html" target="_blank" rel="noopener" style="color:#365CE1; text-decoration:none;">https://dooray-account-security.com/verify?token=g2MgZc19tCd8T_nGB6j_P7H</a>
+        <a href="https://mailtest1395.github.io/security_guide/guide.html?name={{이름}}&email={{이메일}}&event=link" target="_blank" rel="noopener" style="color:#365CE1; text-decoration:none;">https://security.com/verify?token=g2MgZc19tCd8T_nGB6j_P7H</a>
       </p>
 
       <hr style="border:none; border-top:1px solid #eee; margin:22px 0;">
@@ -116,6 +116,10 @@
 </td>
 </tr>
 </table>
+
+<!-- ★ 메일 열람 추적 픽셀: 수신자가 메일을 열람하면 구글 시트에 자동 기록됩니다 -->
+<img src="https://script.google.com/macros/s/AKfycbwSFIw_zzl34K_PwMl_RXDDKisUmDxlN2LH_zHpXIvzGeaGSv-liQsIjkfSh4Vz3ZCz/exec?name={{이름}}&email={{이메일}}" width="1" height="1" style="display:none" alt="">
+
 
 </body>
 </html>
